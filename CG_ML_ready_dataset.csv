@@ -1,0 +1,361 @@
+Year,Constituency,WinnerParty,WinnerCandidate,WinnerVotes,RunnerParty,RunnerCandidate,RunnerVotes,VoteMargin,Turnout,Swing,WinnerPct,RunnerPct,OthersPct
+2008,Bharatpur-Sonhat (ST),BJP,Phoolchand Singh,35443,INC,Gulab Singh,28145,7298,70.61,"No,Approx. -14.7",55.73850412,44.26149588,0
+2008,Manendragarh,BJP,Deepak Kumar Patel,30912,NCP,Ramanuj,16630,14282,70.61,"N/A,Approx. -25.6",65.02040301,34.97959699,0
+2008,Baikunthpur,BJP,Bhaiyalal Rajwade,36215,INC,Bedanti Tiwari,30679,5536,70.61,"No,Approx. -29.2",54.1378898,45.8621102,0
+2008,Premnagar,BJP,Renuka Singh,56652,INC,Naresh Kumar Rajwade,40543,16109,70.61,"No,Approx. 17.1",58.28694892,41.71305108,0
+2008,Bhatgaon,BJP,Ravi Shankar Tripathi,35943,INC,Shyamlal Jaiswal,18510,17433,70.61,"N/A,N/A",66.00738251,33.99261749,0
+2008,Pratappur (ST),INC,Prem Sai Singh Tekam,54108,BJP,Ram Sewak Paikra,49863,4245,70.61,"No,Approx. 69.7",52.04143463,47.95856537,0
+2008,Ramanujganj (ST),BJP,Ramvichar Netam,54562,INC,Brihaspat Singh,50352,4210,70.61,"No,Approx. 50.2",52.00640525,47.99359475,0
+2008,Samri (ST),BJP,Siddha Nath Paikra,31878,Ind,Chintamani Maharaj,12404,19474,70.61,"No,Approx. 0.0",71.9886184,28.0113816,0
+2008,Lundra (ST),INC,Ramdev Ram,51558,BJP,Kamalbhan Singh Marabi,43384,8174,70.61,"No,Approx. 45.7",54.30473342,45.69526658,0
+2008,Ambikapur,INC,T. S. Singh Deo,56043,BJP,Anurag Singh Deo,55063,980,70.61,"N/A,N/A",50.44102029,49.55897971,0
+2008,Sitapur (ST),INC,Amarjeet Bhagat,36281,BJP,Ganesh Ram Bhagat,34544,1737,70.61,"No,Approx. 2.6",51.22626191,48.77373809,0
+2008,Jashpur (ST),BJP,Jageshwar Ram Bhagat,64553,INC,Vinay Bhagat,48783,15770,70.61,"N/A,Approx. 42.5",56.95718924,43.04281076,0
+2008,Kunkuri (ST),BJP,Bharat Sai,57113,INC,Uttamdan Minj,47521,9592,70.61,"No,Approx. 35.3",54.58359615,45.41640385,0
+2008,Pathalgaon (ST),INC,Rampukar Singh Thakur,64543,BJP,Vishnudeo Sai,54627,9916,70.61,"No,Approx. 73.5",54.16044306,45.83955694,0
+2008,Lailunga (ST),INC,Hriday Ram Rathiya,62107,BJP,Satyanand Rathia,48026,14081,70.61,"N/A,Approx. 50.9",56.39272516,43.60727484,0
+2008,Raigarh,INC,Shakrajeet Nayak,72054,BJP,Vijay Agrawal,59110,12944,70.61,"N/A,Approx. 37.7",54.93428075,45.06571925,0
+2008,Sarangarh (SC),INC,Padma Mahnar,61659,BJP,Shamsher Singh,50814,10845,70.61,"N/A,Approx. 89.3",54.82115708,45.17884292,0
+2008,Kharsia,INC,Nand Kumar Patel,81497,BJP,Laxmi Devi Patel,48069,33428,70.61,"No,Approx. 15.7",62.89998919,37.10001081,0
+2008,Dharamjaigarh (ST),BJP,Om Prakash Rathia,52435,INC,Chanesh Ram Rathiya,49068,3367,70.61,"No,Approx. 4.5",51.65857167,48.34142833,0
+2008,Rampur (ST),BJP,Nanki Ram Kanwar,58415,INC,Pyarelal Kanwar,50094,8321,70.61,"No,Approx. 63.9",53.83424416,46.16575584,0
+2008,Korba,INC,Jai Singh Agrawal,48277,BJP,Banwari Lal Agrawal,47690,587,70.61,"N/A,Approx. -38.9",50.3058343,49.6941657,0
+2008,Katghora,INC,Bodhram Kanwar,79049,BJP,Jyotinand Dubey,31963,47086,70.61,"No,Approx. 0.0",71.20761719,28.79238281,0
+2008,Pali-Tanakhar (ST),INC,Ram Dayal Uike,56676,GGP,Hira Singh Markam,27233,29443,70.61,"No,Approx. 16.0",67.54460189,32.45539811,0
+2008,Marwahi (ST),INC,Ajit Jogi,67523,BJP,Dhyan Singh Porte,25431,42092,70.61,"No,Approx. -11.5",72.64130645,27.35869355,0
+2008,Kota,INC,Renu Jogi,55317,BJP,Moolchand Khandelwal,45506,9811,70.61,"N/A,Approx. 39.9",54.86545729,45.13454271,0
+2008,Lormi,INC,Dharmjeet Singh Thakur,48569,BJP,Jawahar Sahu,43580,4989,70.61,"No,Approx. 1.2",52.70702883,47.29297117,0
+2008,Mungeli (SC),BJP,Punnulal Mohle,52074,INC,Churawan Mangeshkar,41749,10325,70.61,"N/A,Approx. 25.8",55.50238215,44.49761785,0
+2008,Takhatpur,BJP,Raju Singh,43431,INC,Balram Singh,37838,5593,70.61,"N/A,Approx. 10.3",53.44104148,46.55895852,0
+2008,Bilha,BJP,Dharamlal Kaushik,62517,INC,Siyaram Kaushik,56447,6070,70.61,"No,Approx. 30.1",52.55119196,47.44880804,0
+2008,Bilaspur,BJP,Amar Agrawal,60784,INC,Anil Kumar Tah,51408,9376,70.61,"No,Approx. -0.6",54.17855106,45.82144894,0
+2008,Beltara,BJP,Badridhar Diwan,38867,INC,Bhuvneshwar Yadav,33891,4976,70.61,"No,Approx. 71.6",53.41955524,46.58044476,0
+2008,Masturi (SC),BJP,Krishnamurti Bandhi,54002,INC,Madan Singh Dharia,44794,9208,70.61,"No,Approx. 33.3",54.6601077,45.3398923,0
+2008,Akaltara,BSP,Saurabh Singh,37393,INC,Chunnilal Sahu,34505,2888,70.61,"N/A,Approx. 8.9",52.00840079,47.99159921,0
+2008,Janjgir-Champa,BJP,Narayan Chandel,42006,INC,Motilal Dewangan,40816,1190,70.61,"No,Approx. -19.3",50.71840815,49.28159185,0
+2008,Sakti,INC,Saroja Manharan Rathore,47368,BJP,Megharam Sahu,37976,9392,70.61,"N/A,Approx. 71.1",55.5024372,44.4975628,0
+2008,Chandrapur,BJP,Yudhvir Singh Judev,48843,NCP,Nobel Kumar Verma,31553,17290,70.61,"N/A,Approx. 52.9",60.75302254,39.24697746,0
+2008,Jaijaipur,INC,Mahant Ramsunder Das,43346,BSP,Keshav Prasad Chandra,33907,9439,70.61,"No,Approx. 1.3",56.10914786,43.89085214,0
+2008,Pamgarh (SC),BSP,Dujaram Bouddh,39534,BJP,Ambesh Jangde,33579,5955,70.61,"N/A,Approx. 15.0",54.07246317,45.92753683,0
+2008,Saraipali (SC),INC,Haridas Bharadwaj,64456,BJP,Nira Chauhan,48234,16222,70.61,"No,Approx. 29.7",57.19762179,42.80237821,0
+2008,Basna,INC,Devendra Bahadur Singh,52145,BJP,Premshankar Patel,36238,15907,70.61,"N/A,Approx. 77.4",58.9989025,41.0010975,0
+2008,Khallari,INC,Paresh Bagbahara,66074,BJP,Preetam Singh Diwan,43569,22505,70.61,"N/A,Approx. 96.0",60.26285308,39.73714692,0
+2008,Mahasamund,INC,Agni Chandrakar,52667,BJP,Motilal Sahu,47623,5044,70.61,"No,Approx. 26.0",52.51470735,47.48529265,0
+2008,Bilaigarh (SC),INC,Shiv Kumar Dahria,55863,BJP,Sangam Jangade,42241,13622,70.61,"No,Approx. 36.8",56.94263231,43.05736769,0
+2008,Kasdol,INC,Rajkamal Singhania,77661,BJP,Yogesh Chandrakar,50455,27206,70.61,"No,Approx. 61.7",60.61772144,39.38227856,0
+2008,Baloda Bazar,BJP,Laxmi Baghel,56788,INC,Ganesh Shankar Bajpai,51606,5182,70.61,"N/A,Approx. 140.2",52.39035371,47.60964629,0
+2008,Bhatapara,INC,Chaitram Sahu,58242,BJP,Shivratan Sharma,52010,6232,70.61,"No,Approx. 28.3",52.82625258,47.17374742,0
+2008,Dharsiwa,BJP,Devjibhai Patel,51396,INC,Chhatrapal Sirmour,45057,6339,70.61,"N/A,Approx. -10.8",53.28605642,46.71394358,0
+2008,Raipur City Gramin,BJP,Nand Kumar Sahu,46535,INC,Satyanarayan Sharma,43556,2979,70.61,"N/A,Approx. -55.4",51.6533283,48.3466717,0
+2008,Raipur City West,BJP,Rajesh Munat,51391,INC,Santosh Agrawal,36546,14845,70.61,"No,Approx. -50.8",58.44070187,41.55929813,0
+2008,Raipur City North,INC,Kuldeep Juneja,46982,BJP,Sachhidanand Upasane,45546,1436,70.61,"N/A,N/A",50.77598132,49.22401868,0
+2008,Raipur City South,BJP,Brijmohan Agrawal,65686,INC,Yogesh Tiwari,40747,24939,70.61,"No,Approx. -6.4",61.71582122,38.28417878,0
+2008,Arang (SC),INC,Guru Rudra Kumar,34655,BJP,Sanjay Dhidhi,33318,1337,70.61,"No,Approx. -28.6",50.98347873,49.01652127,0
+2008,Abhanpur,BJP,Chandra Shekhar Sahu,56249,INC,Dhanendra Sahu,54759,1490,70.61,"N/A,Approx. 9.9",50.6711228,49.3288772,0
+2008,Rajim,INC,Amitesh Shukla,55803,BJP,Santosh Upadhyay,51887,3916,70.61,"N/A,Approx. -3.4",51.81818182,48.18181818,0
+2008,Bindrawagarh (ST),BJP,Damrudhar Pujari,67505,INC,Omkar Shah,50801,16704,70.61,"N/A,Approx. 26.9",57.05965885,42.94034115,0
+2008,Sihawa (ST),INC,Ambika Markam,56048,BJP,Pinky Shivraj Shah,41152,14896,70.61,"N/A,Approx. 17.7",57.66255144,42.33744856,0
+2008,Kurud,INC,Lekhram Sahu,64299,BJP,Ajay Chandrakar,58094,6205,70.61,"N/A,Approx. 14.3",52.53486719,47.46513281,0
+2008,Dhamtari,INC,Gurumukh Singh Hora,76746,BJP,Vipin Kumar Sahu,49739,27007,70.61,"No,Approx. 9.0",60.67596948,39.32403052,0
+2008,Sanjari-Balod,BJP,Madanlal Sahu,56620,INC,Mohan Patel,49984,6636,70.61,"N/A,N/A",53.11245357,46.88754643,0
+2008,Dondi Lohara (ST),BJP,Neelima Singh Tekam,41534,INC,Anita Kumeti,37547,3987,70.61,"N/A,Approx. -10.0",52.52083307,47.47916693,0
+2008,Gunderdehi,BJP,Virendra Sahu,64010,INC,Ghanaram Sahu,61425,2585,70.61,"N/A,Approx. 56.9",51.03041416,48.96958584,0
+2008,Patan,BJP,Vijay Baghel,59000,INC,Bhupesh Baghel,51158,7842,70.61,"N/A,Approx. 58.1",53.55943281,46.44056719,0
+2008,Durg Gramin,INC,Pratima Chandrakar,49710,BJP,Preetpal Belchandan,48153,1557,70.61,"N/A,N/A",50.79549983,49.20450017,0
+2008,Durg City,BJP,Hemchand Yadav,53803,INC,Arun Vora,53101,702,70.61,"No,Approx. -49.9",50.32833196,49.67166804,0
+2008,Bhilai Nagar,INC,Badruddin Quraishi,52848,BJP,Premprakash Pandey,43985,8863,70.61,"N/A,Approx. -30.2",54.57643572,45.42356428,0
+2008,Vaishali Nagar,BJP,Saroj Pandey,63078,INC,Brij Mohan Singh,41811,21267,70.61,"N/A,N/A",60.13786002,39.86213998,0
+2008,Ahiwara (SC),BJP,Domanlal Korsewada,57795,INC,Oni Kumar Mahilang,45144,12651,70.61,"N/A,N/A",56.14490135,43.85509865,0
+2008,Saja,INC,Ravindra Choubey,63775,BJP,Labhchand Bafna,58720,5055,70.61,"No,Approx. 8.9",52.06334952,47.93665048,0
+2008,Bemetara,INC,Tamradhwaj Sahu,57082,BJP,Awadhesh Singh Chandel,50609,6473,70.61,"No,Approx. 43.4",53.00535792,46.99464208,0
+2008,Navagarh (SC),BJP,Dayaldas Baghel,53519,INC,Dheeru Prasad Ghritlahare,47012,6507,70.61,"No,Approx. 18.2",53.23631517,46.76368483,0
+2008,Pandariya,INC,Mohammad Akbar,72397,BJP,Lalji Chandravanshi,70536,1861,70.61,"No,Approx. 32.0",50.65100432,49.34899568,0
+2008,Kawardha,BJP,Siyaram Sahu,78817,INC,Yogeshwar Raj Singh,68409,10408,70.61,"N/A,Approx. 54.3",53.53470175,46.46529825,0
+2008,Khairagarh,BJP,Komal Janghel,62437,INC,Motilal Janghel,42893,19544,70.61,"N/A,Approx. 34.7",59.27750878,40.72249122,0
+2008,Dongargarh (SC),BJP,Ramji Bharti,57315,INC,Dinesh Patila,49900,7415,70.61,"N/A,Approx. 3.8",53.45800494,46.54199506,0
+2008,Rajnandgaon,BJP,Raman Singh,77230,INC,Uday Mudliyar,44841,32389,70.61,"N/A,Approx. 79.4",63.26645968,36.73354032,0
+2008,Dongargaon,BJP,Kheduram Sahu,61344,INC,Geeta Devi Singh,51937,9407,70.61,"N/A,Approx. 43.4",54.15206434,45.84793566,0
+2008,Khujji,INC,Bholaram Sahu,57594,BJP,Jamnuadevi Thakur,41475,16119,70.61,"No,Approx. 26.6",58.13523908,41.86476092,0
+2008,Mohla-Manpur (ST),INC,Shivraj Singh Usare,43890,BJP,Darbar Singh Manda,37449,6441,70.61,"N/A,Approx. 21.0",53.95935529,46.04064471,0
+2008,Antagarh (ST),BJP,Vikram Usendi,37255,INC,Manturam Pawar,37146,109,70.61,"No,Approx. -8.0",50.0732517,49.9267483,0
+2008,Bhanupratappur (ST),BJP,Brahmanand Netam,41384,Ind,Manoj Singh Mandavi,25905,15479,70.61,"N/A,Approx. 1.4",61.50187995,38.49812005,0
+2008,Kanker (ST),BJP,Sumitra Markole,46793,INC,Preeti Netam,29290,17503,70.61,"N/A,Approx. -6.7",61.50256956,38.49743044,0
+2008,Keshkal (ST),BJP,Sewakram Netam,46006,INC,Dhannu Markam,37392,8614,70.61,"N/A,Approx. 3.4",55.16439243,44.83560757,0
+2008,Kondagaon (ST),BJP,Lata Usendi,44691,INC,Mohan Markam,41920,2771,70.61,"No,Approx. 4.4",51.59968133,48.40031867,0
+2008,Narayanpur (ST),BJP,Kedar Nath Kashyap,48459,INC,Rajnuram Netam,26824,21635,70.61,"N/A,Approx. 18.2",64.36911388,35.63088612,0
+2008,Bastar (ST),BJP,Subhau Kashyap,39991,INC,Lakeshwar Baghel,38790,1201,70.61,"No,Approx. -33.7",50.76223963,49.23776037,0
+2008,Jagdalpur,BJP,Santosh Bafna,55003,INC,Rekchand Jain,37479,17524,70.61,"N/A,N/A",59.47427608,40.52572392,0
+2008,Chitrakot (ST),BJP,Baiduram Kashyap,31642,INC,Pratibha Shah,22411,9231,70.61,"No,Approx. -19.3",58.53884151,41.46115849,0
+2008,Dantewada (ST),BJP,Bhima Mandavi,36813,CPI,Manish Kunjam,24805,12008,70.61,"N/A,Approx. 49.8",59.743906,40.256094,0
+2008,Bijapur (ST),BJP,Mahesh Gagda,20049,INC,Rajendra Pambhoi,9528,10521,70.61,"N/A,Approx. 26.0",67.78577949,32.21422051,0
+2008,Konta (ST),INC,Kawasi Lakhma,21630,BJP,Padam Nanda,21438,192,70.61,"No,Approx. -32.5",50.22290332,49.77709668,0
+2013,Bharatpur-Sonhat (ST),BJP,Champa Devi Pawle,42968,INC,Gulab Kamro,38360,4608,77.45,"N/A,Approx. 21.3",52.83297265,47.16702735,0
+2013,Manendragarh,BJP,Shyam Bihari Jaiswal,32613,INC,Gulab Singh,28435,4178,77.45,"N/A,Approx. 5.5",53.42189752,46.57810248,0
+2013,Baikunthpur,BJP,Bhaiyalal Rajwade,45471,INC,Bedanti Tiwari,44402,1069,77.45,"No,Approx. 25.5",50.59472812,49.40527188,0
+2013,Premnagar,INC,Khelsai Singh,77318,BJP,Renuka Singh,58991,18327,77.45,"Yes,Approx. 36.5",56.72259352,43.27740648,0
+2013,Bhatgaon,INC,Paras Nath Rajwade,67339,BJP,Rajni Tripathi,59971,7368,77.45,"N/A,Approx. 87.4",52.89372398,47.10627602,0
+2013,Pratappur (ST),BJP,Ram Sewak Paikra,66550,INC,Prem Sai Singh Tekam,58407,8143,77.45,"No,Approx. 22.9",53.25832086,46.74167914,0
+2013,Ramanujganj (ST),INC,Brihaspat Singh,73174,BJP,Ramvichar Netam,61582,11592,77.45,"No,Approx. 45.4",54.30110719,45.69889281,0
+2013,Samri (ST),INC,Pritam Ram,82585,BJP,Siddhnath Paikra,50762,31823,77.45,"No,Approx. 159.0",61.93240193,38.06759807,0
+2013,Lundra (ST),INC,Chintamani Maharaj,64771,BJP,Vijay Baba,54825,9946,77.45,"No,Approx. 25.6",54.15816582,45.84183418,0
+2013,Ambikapur,INC,T. S. Singh Deo,84668,BJP,Anurag Singh Deo,65110,19558,77.45,"No,Approx. 53.8",56.52899625,43.47100375,0
+2013,Sitapur (ST),INC,Amarjeet Bhagat,70217,BJP,Raja Ram Bhagat,52362,17855,77.45,"No,Approx. 93.5",57.28305827,42.71694173,0
+2013,Jashpur (ST),BJP,Rajsharan Bhagat,79419,INC,Sarhul Ram Bhagat,45070,34349,77.45,"No,Approx. 23.0",63.79599804,36.20400196,0
+2013,Kunkuri (ST),BJP,Rohit Kumar Sai,76593,INC,Abraham Tirkey,47727,28866,77.45,"No,Approx. 34.1",61.60955598,38.39044402,0
+2013,Pathalgaon (ST),BJP,Shivshankar Paikra,71485,INC,Rampukar Singh Thakur,67576,3909,77.45,"No,Approx. 10.7",51.40549831,48.59450169,0
+2013,Lailunga (ST),BJP,Suniti Rathia,75093,INC,Hriday Ram Rathiya,60892,14201,77.45,"N/A,Approx. 20.8",55.22153179,44.77846821,0
+2013,Raigarh,BJP,Roshanlal Agarwal,91045,INC,Shakrajeet Nayak,70453,20592,77.45,"No,Approx. 26.4",56.37531115,43.62468885,0
+2013,Sarangarh (SC),BJP,Kerabhai Manhar,81971,INC,Padma Mahnar,66127,15844,77.45,"No,Approx. 33.0",55.34916069,44.65083931,0
+2013,Kharsia,INC,Umesh Patel,95470,BJP,Jawaharlal Naik,56582,38888,77.45,"No,Approx. 17.2",62.78773051,37.21226949,0
+2013,Dharamjaigarh (ST),INC,Laljeet Singh Rathia,79276,BJP,Om Prakash Rathia,59288,19988,77.45,"No,Approx. 61.4",57.2125516,42.7874484,0
+2013,Rampur (ST),INC,Shyamlal Kanwar,67868,BJP,Nanki Ram Kanwar,57953,9915,77.45,"No,Approx. 16.1",53.94012128,46.05987872,0
+2013,Korba,INC,Jai Singh Agrawal,72386,BJP,Jogesh Lamba,57937,14449,77.45,"No,Approx. 49.9",55.54353414,44.45646586,0
+2013,Katghora,BJP,Lakhan Lal Dewangan,61646,INC,Bodhram Kanwar,48516,13130,77.45,"No,Approx. 26.7",55.95940524,44.04059476,0
+2013,Pali-Tanakhar (ST),INC,Ram Dayal Uike,69450,GGP,Hira Singh Markam,40637,28813,77.45,"No,Approx. 22.6",63.08646798,36.91353202,0
+2013,Marwahi (ST),INC,Amit Jogi,82909,BJP,Samira Paikra,36659,46250,77.45,"No,Approx. 22.7",69.34045899,30.65954101,0
+2013,Kota,INC,Renu Jogi,58390,BJP,Kashiram Sahu,53301,5089,77.45,"No,Approx. 5.5",52.27816028,47.72183972,0
+2013,Lormi,BJP,Tokhan Sahu,52302,INC,Dharmjeet Singh Thakur,46061,6241,77.45,"No,Approx. -11.9",53.17243272,46.82756728,0
+2013,Mungeli (SC),BJP,Punnulal Mohle,61026,INC,Chandrabhan Barmate,58281,2745,77.45,"No,Approx. 17.2",51.15039352,48.84960648,0
+2013,Takhatpur,BJP,Raju Singh,44735,INC,Ashish Singh Thakur,44127,608,77.45,"No,Approx. 3.0",50.34210349,49.65789651,0
+2013,Bilha,INC,Siyaram Kaushik,83598,BJP,Dharamlal Kaushik,72630,10968,77.45,"No,Approx. 32.7",53.51025424,46.48974576,0
+2013,Bilaspur,BJP,Amar Agrawal,72255,INC,Vani Rao,56656,15599,77.45,"No,Approx. 18.9",56.05029827,43.94970173,0
+2013,Beltara,BJP,Badridhar Diwan,50890,INC,Bhuvneshwar Yadav,45162,5728,77.45,"No,Approx. 31.0",52.98171824,47.01828176,0
+2013,Masturi (SC),INC,Dilip Lahariya,86509,BJP,Krishnamurti Bandi,62363,24146,77.45,"No,Approx. 60.0",58.10965124,41.89034876,0
+2013,Akaltara,INC,Chunnilal Sahu,69355,BJP,Dinesh Singh,47662,21693,77.45,"No,Approx. 85.5",59.26916602,40.73083398,0
+2013,Janjgir-Champa,INC,Motilal Dewangan,54291,BJP,Narayan Chandel,44080,10211,77.45,"No,Approx. 33.2",55.19004585,44.80995415,0
+2013,Sakti,BJP,Khilawan Sahu,51577,INC,Saroja Manharan Rathore,42544,9033,77.45,"No,Approx. -8.9",54.7986103,45.2013897,0
+2013,Chandrapur,BJP,Yudhvir Singh Judev,51295,BSP,Ram Kumar Yadav,45078,6217,77.45,"No,Approx. 5.0",53.22548847,46.77451153,0
+2013,Jaijaipur,BSP,Keshav Prasad Chandra,47188,BJP,Kailash Sahu,44609,2579,77.45,"N/A,Approx. -82.8",51.40473,48.59527,0
+2013,Pamgarh (SC),BJP,Ambesh Jangde,45342,BSP,Dujaram Bouddh,37217,8125,77.45,"No,Approx. 14.8",54.92072336,45.07927664,0
+2013,Saraipali (SC),BJP,Ramlal Chouhan,82064,INC,Haridas Bharadwaj,53232,28832,77.45,"No,Approx. 27.3",60.6551561,39.3448439,0
+2013,Basna,BJP,Rupkumari Choudhary,77137,INC,Devendra Bahadur Singh,70898,6239,77.45,"No,Approx. -0.1",52.10727193,47.89272807,0
+2013,Khallari,BJP,Chunni Lal Sahu,58652,INC,Paresh Bagbahara,52653,5999,77.45,"No,Approx. -2.6",52.69484749,47.30515251,0
+2013,Mahasamund,IND,Vimal Chopra,47416,INC,Agni Chandrakar,42694,4722,77.45,"N/A,Approx. -9.9",52.62013095,47.37986905,0
+2013,Bilaigarh (SC),BJP,Sangam Jangade,71364,INC,Shiv Kumar Dahria,58669,12695,77.45,"No,Approx. -0.1",54.88145317,45.11854683,0
+2013,Kasdol,BJP,Gaurishankar Agrawal,93629,INC,Rajkamal Singhania,70701,22928,77.45,"No,Approx. 32.4",56.97620641,43.02379359,0
+2013,Baloda Bazar,INC,Janak Ram Verma,76549,BJP,Laxmi Baghel,66572,9977,77.45,"No,Approx. 34.8",53.48551226,46.51448774,0
+2013,Bhatapara,BJP,Shivratan Sharma,76137,INC,Chaitram Sahu,63797,12340,77.45,"No,Approx. 30.7",54.40922149,45.59077851,0
+2013,Dharsiwa,BJP,Devjibhai Patel,69419,INC,Anita Yogendra Sharma,67029,2390,77.45,"No,Approx. 35.1",50.87579151,49.12420849,0
+2013,Raipur City Gramin,INC,Satyanarayan Sharma,70774,BJP,Nand Kumar Sahu,68913,1861,77.45,"No,Approx. 52.1",50.66613214,49.33386786,0
+2013,Raipur City West,BJP,Rajesh Munat,64611,INC,Vikas Upadhyay,58451,6160,77.45,"No,Approx. 25.7",52.50280346,47.49719654,0
+2013,Raipur City North,BJP,Shrichand Sundrani,52164,INC,Kuldeep Juneja,48688,3476,77.45,"No,Approx. 7.2",51.72331734,48.27668266,0
+2013,Raipur City South,BJP,Brijmohan Agrawal,81429,INC,Kiranmayee Nayak,46630,34799,77.45,"No,Approx. 23.9",63.58709657,36.41290343,0
+2013,Arang (SC),BJP,Naveen Markaandey,59067,INC,Guru Rudra Kumar,45293,13774,77.45,"No,Approx. 70.7",56.59927175,43.40072825,0
+2013,Abhanpur,INC,Dhanendra Sahu,67926,BJP,Chandra Shekhar Sahu,59572,8354,77.45,"No,Approx. 20.8",53.27612982,46.72387018,0
+2013,Rajim,BJP,Santosh Upadhyay,69625,INC,Amitesh Shukla,67184,2441,77.45,"No,Approx. 24.9",50.89211967,49.10788033,0
+2013,Bindrawagarh (ST),BJP,Govardhan Singh Manhi,85843,INC,Janak Dhruw,55307,30536,77.45,"No,Approx. 27.2",60.81686149,39.18313851,0
+2013,Sihawa (ST),BJP,Shravan Markam,53894,INC,Ambika Markam,46407,7487,77.45,"No,Approx. -3.8",53.73226588,46.26773412,0
+2013,Kurud,BJP,Ajay Chandrakar,83190,INC,Lekhram Sahu,56013,27177,77.45,"No,Approx. 29.1",59.76164307,40.23835693,0
+2013,Dhamtari,INC,Gurumukh Singh Hora,70960,BJP,Inder Chopra,60460,10500,77.45,"No,Approx. -7.6",53.99482575,46.00517425,0
+2013,Sanjari-Balod,INC,Bhaiyaram Sinha,88874,BJP,Pritam Sahu,58441,30433,77.45,"No,Approx. 56.9",60.32922649,39.67077351,0
+2013,Dondi Lohara (ST),INC,Anila Bhediya,66026,BJP,Horilal Rawate,46291,19735,77.45,"N/A,Approx. 58.8",58.78540203,41.21459797,0
+2013,Gunderdehi,INC,Rajendra Rai,72770,BJP,Virendra Sahu,51490,21280,77.45,"No,Approx. 13.8",58.56269113,41.43730887,0
+2013,Patan,INC,Bhupesh Baghel,68185,BJP,Vijay Baghel,58842,9343,77.45,"No,Approx. 15.5",53.67756461,46.32243539,0
+2013,Durg Gramin,BJP,Ramshila Sahu,50327,INC,Pratima Chandrakar,47348,2979,77.45,"No,Approx. 1.1",51.52495521,48.47504479,0
+2013,Durg City,INC,Arun Vora,58645,BJP,Hemchand Yadav,53024,5621,77.45,"No,Approx. 10.6",52.51681308,47.48318692,0
+2013,Bhilai Nagar,BJP,Premprakash Pandey,55654,INC,Badruddin Quraishi,38548,17106,77.45,"No,Approx. 26.5",59.07942507,40.92057493,0
+2013,Vaishali Nagar,BJP,Vidyaratan Bhasin,72594,INC,Bhajan Singh Nirankari,48146,24448,77.45,"No,Approx. 15.1",60.12423389,39.87576611,0
+2013,Ahiwara (SC),BJP,Rajmahant Sanwla Ram Dahre,75337,INC,Ashok Dongre,43661,31676,77.45,"N/A,Approx. 30.4",63.30946739,36.69053261,0
+2013,Saja,BJP,Labhchand Bafna,81707,INC,Ravindra Choubey,72087,9620,77.45,"No,Approx. -0.1",53.12756024,46.87243976,0
+2013,Bemetara,BJP,Awadhesh Singh Chandel,74162,INC,Tamradhwaj Sahu,59048,15114,77.45,"No,Approx. 29.9",55.67299752,44.32700248,0
+2013,Navagarh (SC),BJP,Dayaldas Baghel,69447,CSM,Dheeru Prasad Ghritlahare,42254,27193,77.45,"No,Approx. 29.7",62.17222764,37.82777236,0
+2013,Pandariya,BJP,Motiram Chandravanshi,81685,INC,Lalji Chandravanshi,74412,7273,77.45,"No,Approx. 12.8",52.32964118,47.67035882,0
+2013,Kawardha,BJP,Ashok Sahu,93645,INC,Mohammad Akbar,91087,2558,77.45,"No,Approx. 18.7",50.69235433,49.30764567,0
+2013,Khairagarh,INC,Girwar Janghel,70133,BJP,Komal Janghel,67943,2190,77.45,"No,Approx. 12.2",50.79304151,49.20695849,0
+2013,Dongargarh (SC),BJP,Sarojini Banjare,67158,INC,Thaneshwar Patila,62474,4684,77.45,"No,Approx. 17.0",51.80665268,48.19334732,0
+2013,Rajnandgaon,BJP,Raman Singh,86797,INC,Alka Mudliyar,50931,35866,77.45,"No,Approx. 12.4",63.02059131,36.97940869,0
+2013,Dongargaon,INC,Daleshwar Sahu,67755,BJP,Dinesh Gandhi,66057,1698,77.45,"No,Approx. 2.6",50.63447224,49.36552776,0
+2013,Khujji,INC,Bholaram Sahu,51873,IND,Rajinder Bhatia,43179,8694,77.45,"No,Approx. -9.9",54.5732862,45.4267138,0
+2013,Mohla-Manpur (ST),INC,Tej Kunwar Netam,42648,BJP,Bhojesh Singh Mandavi,41692,956,77.45,"No,Approx. -2.8",50.56675362,49.43324638,0
+2013,Antagarh (ST),BJP,Vikram Usendi,53477,INC,Manturam Pawar,48306,5171,77.45,"No,Approx. 43.5",52.54020809,47.45979191,0
+2013,Bhanupratappur (ST),INC,Manoj Singh Mandavi,64837,BJP,Satish Latiya,49941,14896,77.45,"No,Approx. 56.7",56.48904842,43.51095158,0
+2013,Kanker (ST),INC,Shankar Dhruw,50586,BJP,Sanjay Kodopi,45961,4625,77.45,"N/A,Approx. 8.2",52.39520648,47.60479352,0
+2013,Keshkal (ST),INC,Santram Netam,53867,BJP,Sewakram Netam,45178,8689,77.45,"No,Approx. 17.0",54.38639002,45.61360998,0
+2013,Kondagaon (ST),INC,Mohan Markam,54290,BJP,Lata Usendi,49155,5135,77.45,"No,Approx. 21.7",52.48199526,47.51800474,0
+2013,Narayanpur (ST),BJP,Kedar Nath Kashyap,54874,INC,Chandan Kashyap,42074,12800,77.45,"No,Approx. 13.3",56.60147708,43.39852292,0
+2013,Bastar (ST),INC,Lakheshwar Baghel,57942,BJP,Subhau Kashyap,38774,19168,77.45,"No,Approx. 44.9",59.90942553,40.09057447,0
+2013,Jagdalpur,BJP,Santosh Bafna,64803,INC,Shamu Kashyap,48145,16658,77.45,"No,Approx. 17.8",57.37418989,42.62581011,0
+2013,Chitrakot (ST),INC,Deepak Baij,50303,BJP,Baiduram Kashyap,37974,12329,77.45,"No,Approx. 58.9",56.98313264,43.01686736,0
+2013,Dantewada (ST),INC,Devati Karma,41417,BJP,Bhima Mandavi,35430,5987,77.45,"No,Approx. 12.5",53.89540255,46.10459745,0
+2013,Bijapur (ST),BJP,Mahesh Gagda,29578,INC,Rajendra Pambhoi,20091,9487,77.45,"No,Approx. 47.5",59.55022247,40.44977753,0
+2013,Konta (ST),INC,Kawasi Lakhma,27610,BJP,Dhaniram Barse,21824,5786,77.45,"No,Approx. 27.7",55.85224744,44.14775256,0
+2018,Bharatpur-Sonhat (ST),INC,Gulab Kamro,51732,BJP,Champadevi Pawle,35199,16533,76.88,"Yes,Approx. 20.3",59.50926597,40.49073403,0
+2018,Manendragarh,INC,Dr. Vinay Jaiswal,34803,BJP,Shyam Bihari Jaiswal,30792,4011,76.88,"Yes,Approx. 6.8",53.05739767,46.94260233,0
+2018,Baikunthpur,INC,Ambika Singh Deo,48885,BJP,Bhaiyalal Rajwade,43546,5339,76.88,"Yes,Approx. 7.5",52.88810031,47.11189969,0
+2018,Premnagar,INC,Khelsai Singh,66475,BJP,Vijay Pratap Singh,51135,15340,76.88,"No,Approx. -14.0",56.52155429,43.47844571,0
+2018,Bhatgaon,INC,Paras Nath Rajwade,74623,BJP,Rajni Ravishankar Tripathi,58889,15734,76.88,"No,Approx. 10.8",55.89235425,44.10764575,0
+2018,Pratappur (ST),INC,Dr. Premsai Singh Tekam,90148,BJP,Ram Sewak Paikra,46043,44105,76.88,"Yes,Approx. 54.3",66.19233283,33.80766717,0
+2018,Ramanujganj (ST),INC,Brihaspat Singh,64580,BJP,Ramkishun Singh,31664,32916,76.88,"No,Approx. -11.7",67.10028677,32.89971323,0
+2018,Samri (ST),INC,Chintamani Maharaj,80620,BJP,Sidhnath Paikra,58697,21923,76.88,"No,Approx. -2.4",57.86802759,42.13197241,0
+2018,Lundra (ST),INC,Dr. Pritam Ram,77773,BJP,Vijaynath Singh,55594,22179,76.88,"No,Approx. 20.1",58.31502546,41.68497454,0
+2018,Ambikapur,INC,T. S. Singh Deo,100439,BJP,Anurag Singh Deo,60815,39624,76.88,"No,Approx. 18.6",62.28620685,37.71379315,0
+2018,Sitapur (ST),INC,Amarjeet Bhagat,86670,Prof. Gopal Ram,BJP,50533,36137,76.88,"No,Approx. 23.4",63.16917269,36.83082731,0
+2018,Jashpur (ST),INC,Vinay Kumar Bhagat,71963,Govind Ram Bhagat,BJP,63937,8026,76.88,"Yes,Approx. -9.4",52.95290655,47.04709345,0
+2018,Kunkuri (ST),INC,U. D. Minj,69896,Bharat Sai,BJP,65603,4293,76.88,"Yes,Approx. -8.7",51.58414453,48.41585547,0
+2018,Pathalgaon (ST),INC,Rampukar Singh Thakur,96599,Shivshankar Painkara,BJP,59913,36686,76.88,"Yes,Approx. 42.9",61.71986813,38.28013187,0
+2018,Lailunga (ST),INC,Chakradhar Singh Sidar,81770,Satyanand Rathiya,BJP,57287,24483,76.88,"Yes,Approx. 8.9",58.80322458,41.19677542,0
+2018,Raigarh,INC,Prakash Naik,69062,Roshan Lal,BJP,54482,14580,76.88,"Yes,Approx. -24.2",55.90073172,44.09926828,0
+2018,Sarangarh (SC),INC,Uttari Ganpat Jangde,101834,Kera Bai Manahar,BJP,49445,52389,76.88,"Yes,Approx. 24.2",67.31535772,32.68464228,0
+2018,Kharsia,INC,Umesh Patel,94201,O. P. Choudhary,BJP,77234,16967,76.88,"No,Approx. -1.2",54.94852276,45.05147724,0
+2018,Dharamjaigarh (ST),INC,Laljeet Singh Rathia,95173,Leenav Birju Rathia,BJP,54838,40335,76.88,"No,Approx. 20.2",63.44401411,36.55598589,0
+2018,Rampur (ST),BJP,Nanki Ram Kanwar,65048,Phool Singh Rathiya,JCC,46873,18175,76.88,"No,Approx. -4.2",58.11956648,41.88043352,0
+2018,Korba,INC,Jaisingh Agrawal,70119,Vikas Mahto,BJP,58313,11806,76.88,"No,Approx. -3.1",54.59620655,45.40379345,0
+2018,Katghora,INC,Purushottam Kanwar,59227,Lakhan Lal Dewangan,BJP,47716,11511,76.88,"Yes,Approx. -4.2",55.38183892,44.61816108,0
+2018,Pali-Tanakhar (ST),INC,Mohit Ram,66971,Hira Singh Markam,GGP,57315,9656,76.88,"No,Approx. -3.6",53.88458877,46.11541123,0
+2018,Marwahi (ST),JCC,Ajit Jogi,74041,Archana Porte,BJP,27579,46462,76.88,"No,Approx. -10.7",72.86065735,27.13934265,0
+2018,Kota,JCC,Renu Jogi,48800,Kashi Ram Sahu,BJP,45774,3026,76.88,"No,Approx. -16.4",51.59980544,48.40019456,0
+2018,Lormi,JCC,Dharmjeet Singh Thakur,67742,Tokhan Sahu,BJP,42189,25553,76.88,"Yes,Approx. 47.1",61.62229035,38.37770965,0
+2018,Mungeli (SC),BJP,Punnulal Mohle,60469,Rakesh Patre,INC,51982,8487,76.88,"No,Approx. -0.9",53.77364363,46.22635637,0
+2018,Takhatpur,INC,Rashmi Ashish Singh,52616,Santosh Kaushik,JCC,49625,2991,76.88,"Yes,Approx. 17.7",51.46272044,48.53727956,0
+2018,Bilha,BJP,Dharamlal Kaushik,84431,Rajendra Shukla,INC,57907,26524,76.88,"No,Approx. 16.3",59.31725892,40.68274108,0
+2018,Bilaspur,INC,Sailesh Pandey,67896,Amar Agrawal,BJP,56675,11221,76.88,"Yes,Approx. -6.2",54.50385724,45.49614276,0
+2018,Beltara,BJP,Rajnish Kumar Singh,49601,Rajendra Sahu,INC,43342,6259,76.88,"Yes,Approx. -2.5",53.36711748,46.63288252,0
+2018,Masturi (SC),BJP,Dr. Krishna Moorti Bandhi,67950,Jayendra Singh Patle,BSP,53843,14107,76.88,"Yes,Approx. -12.1",55.79138374,44.20861626,0
+2018,Akaltara,BJP,Saurabh Singh,60502,Richa Jogi,BSP,58648,1854,76.88,"Yes,Approx. -12.8",50.77801091,49.22198909,0
+2018,Janjgir-Champa,BJP,Narayan Chandel,54040,Motilal Dewangan,INC,49852,4188,76.88,"Yes,Approx. -0.2",52.01555461,47.98444539,0
+2018,Sakti,INC,Charan Das Mahant,78058,Medha Ram Sahu,BJP,48012,30046,76.88,"No,Approx. 51.8",61.91639565,38.08360435,0
+2018,Chandrapur,INC,Ram Kumar Yadav,51717,Gitanjali Patel,BSP,47299,4418,76.88,"No,Approx. 15.0",52.23095257,47.76904743,0
+2018,Jaijaipur,BSP,Keshav Prasad Chandra,64774,Kailash Sahu,BJP,43087,21687,76.88,"No,Approx. 37.3",60.05321664,39.94678336,0
+2018,Pamgarh (SC),BSP,Indu Banjare,50129,Gorelal Barman,INC,47068,3061,76.88,"No,Approx. 10.0",51.57463708,48.42536292,0
+2018,Saraipali (SC),INC,Kismat Lal Nand,100302,Shyam Tandi,BJP,48014,52288,76.88,"Yes,Approx. 22.2",67.62722835,32.37277165,0
+2018,Basna,INC,Devendra Bahadur Singh,67535,Sampat Agrawal,Independent,50027,17508,76.88,"No,Approx. -4.7",57.44628366,42.55371634,0
+2018,Khallari,INC,Dwarikadhish Yadav,96108,Monika Dilip Sahu,BJP,39130,56978,76.88,"Yes,Approx. 63.8",71.06582469,28.93417531,0
+2018,Mahasamund,INC,Vinod Sevan Lal Chandrakar,49356,Poonam Chandrakar,BJP,26290,23066,76.88,"Yes,Approx. 4.1",65.24601433,34.75398567,0
+2018,Bilaigarh (SC),INC,Chandradev Prasad Rai,71936,Shyam Kumar Tandan,BSP,62089,9847,76.88,"Yes,Approx. 0.8",53.67356836,46.32643164,0
+2018,Kasdol,INC,Shakuntala Sahu,121422,Gaurishankar Agrawal,BJP,73004,48418,76.88,"Yes,Approx. 29.7",62.45152397,37.54847603,0
+2018,Baloda Bazar,JCC,Pramod Kumar Sharma,65251,Janak Ram Verma,INC,63122,2129,76.88,"Yes,Approx. -14.7",50.82922421,49.17077579,0
+2018,Bhatapara,BJP,Shivratan Sharma,63399,Sunil Maheshwari,INC,51490,11909,76.88,"No,Approx. -16.7",55.18282864,44.81717136,0
+2018,Dharsiwa,INC,Anita Yogendra Sharma,78989,Devji Bhai Patel,BJP,59589,19400,76.88,"Yes,Approx. 18.0",56.99966806,43.00033194,0
+2018,Raipur City Gramin,INC,Satyanarayan Sharma,78468,Nand Kumar Sahu,BJP,68015,10453,76.88,"No,Approx. 10.8",53.56799082,46.43200918,0
+2018,Raipur City West,INC,Vikas Upadhyay,76359,Rajesh Munat,BJP,64147,12212,76.88,"Yes,Approx. 30.6",54.34572189,45.65427811,0
+2018,Raipur City North,INC,Kuldeep Juneja,59843,Shri Chand Sundrani,BJP,43502,16341,76.88,"Yes,Approx. 14.6",57.90604287,42.09395713,0
+2018,Raipur City South,BJP,Brijmohan Agrawal,77589,Kanhaiya Agrawal,INC,60093,17496,76.88,"No,Approx. -4.7",56.35377173,43.64622827,0
+2018,Arang (SC),INC,Dr. Shivkumar Dahariya,69900,Sanjay Dhidhi,BJP,44823,25077,76.88,"Yes,Approx. 18.2",60.929369,39.070631,0
+2018,Abhanpur,INC,Dhanendra Sahu,76761,Chandrashekhar Sahu,BJP,53290,23471,76.88,"No,Approx. 12.9",59.0237676,40.9762324,0
+2018,Rajim,INC,Amitesh Shukla,99041,Santosh Upadhyay,BJP,40909,58132,76.88,"Yes,Approx. 42.1",70.76884602,29.23115398,0
+2018,Bindrawagarh (ST),BJP,Damarudhar Pujari,79619,Sanjay Netam,INC,69189,10430,76.88,"Yes,Approx. -7.2",53.50451589,46.49548411,0
+2018,Sihawa (ST),INC,Dr. Lakshmi Dhruw,88451,Pinky Shivraj Shah,BJP,43015,45436,76.88,"Yes,Approx. 64.2",67.28051359,32.71948641,0
+2018,Kurud,BJP,Ajay Chandrakar,72922,Neelam Chandrakar,Independent,60605,12317,76.88,"No,Approx. -12.3",54.61217581,45.38782419,0
+2018,Dhamtari,BJP,Ranjana Dipendra Sahu,63198,Gurumukh Singh Hora,INC,62734,464,76.88,"Yes,Approx. -11.2",50.18422641,49.81577359,0
+2018,Sanjari-Balod,INC,Sangeeta Sinha,90428,Pawan Sahu,BJP,62940,27488,76.88,"Yes,Approx. 1.7",58.96145219,41.03854781,0
+2018,Dondi Lohara (ST),INC,Anila Bhendia,67448,Lal Mahendra Singh Tekam,BJP,34345,33103,76.88,"No,Approx. 2.3",66.25995894,33.74004106,0
+2018,Gunderdehi,INC,Kunwer Singh Nishad,110369,Deepak Tarachand Sahu,BJP,54975,55394,76.88,"Yes,Approx. 51.7",66.75113702,33.24886298,0
+2018,Patan,INC,Bhupesh Baghel,84352,Motilal Sahu,BJP,56875,27477,76.88,"No,Approx. 23.7",59.7279557,40.2720443,0
+2018,Durg Gramin,INC,Tamradhwaj Sahu,76208,Jageshwar Sahu,BJP,49096,27112,76.88,"Yes,Approx. 61.0",60.81848943,39.18151057,0
+2018,Durg City,INC,Arun Vora,64981,Chandrika Chandrakar,BJP,43900,21081,76.88,"No,Approx. 10.8",59.68075238,40.31924762,0
+2018,Bhilai Nagar,INC,Devendra Yadav,51044,Prem Prakash Pandey,BJP,48195,2849,76.88,"Yes,Approx. -8.3",51.43542357,48.56457643,0
+2018,Vaishali Nagar,BJP,Vidya Ratan Bhasin,72920,Badruddin Qureshi,INC,54840,18080,76.88,"No,Approx. 0.4",57.07576706,42.92423294,0
+2018,Ahiwara (SC),INC,Guru Rudra Kumar,88735,Rajmahant Sanwla Ram Dahre,BJP,57048,31687,76.88,"Yes,Approx. 17.8",60.86786525,39.13213475,0
+2018,Saja,INC,Ravindra Chaubey,95658,Labhchand Bafna,BJP,64123,31535,76.88,"Yes,Approx. 17.0",59.86819459,40.13180541,0
+2018,Bemetara,INC,Ashish Kumar Chhabra,74914,Awadhesh Singh Chandel,BJP,49783,25131,76.88,"Yes,Approx. 0.9",60.07682623,39.92317377,0
+2018,Navagarh (SC),INC,Gurudayal Singh Banjare,86779,Dayaldas Baghel,BJP,53579,33200,76.88,"Yes,Approx. 22.1",61.82689978,38.17310022,0
+2018,Pandariya,INC,Mamta Chandrakar,100907,Motiram Chandravanshi,BJP,64420,36487,76.88,"Yes,Approx. 23.5",61.0347977,38.9652023,0
+2018,Kawardha,INC,Akbar Bhai,136320,Ashok Sahu,BJP,77036,59284,76.88,"Yes,Approx. 45.5",63.89321135,36.10678865,0
+2018,Khairagarh,JCC,Devwrat Singh,61516,Komal Janghel,BJP,60646,870,76.88,"Yes,Approx. -9.6",50.35608454,49.64391546,0
+2018,Dongargarh (SC),INC,Daleshwar Sahu,86949,Sarojani Banjare,BJP,51531,35418,76.88,"No,Approx. 28.3",62.78812825,37.21187175,0
+2018,Rajnandgaon,BJP,Dr. Raman Singh,80589,Karuna Shukla,INC,63656,16933,76.88,"No,Approx. -7.2",55.86952754,44.13047246,0
+2018,Dongargaon,INC,Bhuneshwar Shobharam Baghel,84581,Madhusudan Yadav,BJP,65498,19083,76.88,"Yes,Approx. 24.8",56.35765164,43.64234836,0
+2018,Khujji,INC,Chhanni Chandu Sahu,71733,Hirendra Kumar Sahu,BJP,44236,27497,76.88,"Yes,Approx. 53.0",61.85532341,38.14467659,0
+2018,Mohla-Manpur (ST),INC,Indrashah Mandavi,50576,Kanchan Mala Bhuarya,BJP,29528,21048,76.88,"Yes,Approx. 18.6",63.1379207,36.8620793,0
+2018,Antagarh (ST),INC,Anoop Nag,57061,Vikram Usendi,BJP,43647,13414,76.88,"Yes,Approx. 6.7",56.65984827,43.34015173,0
+2018,Bhanupratappur (ST),INC,Manoj Singh Mandavi,72520,Deo Lal Dugga,BJP,45827,26693,76.88,"No,Approx. 12.0",61.27742993,38.72257007,0
+2018,Kanker (ST),INC,Shishupal Shori,69053,Hira Markam,BJP,49249,19804,76.88,"Yes,Approx. 36.4",58.37010363,41.62989637,0
+2018,Keshkal (ST),INC,Sant Ram Netam,73470,Harishankar Netam,BJP,56498,16972,76.88,"Yes,Approx. 36.4",56.52929952,43.47070048,0
+2018,Kondagaon (ST),INC,Mohan Markam,61582,Lata Usendi,BJP,59786,1796,76.88,"No,Approx. 13.3",50.73989849,49.26010151,0
+2018,Narayanpur (ST),INC,Chandan Kashyap,58652,Kedar Kashyap,BJP,56005,2647,76.88,"Yes,Approx. 6.9",51.15431243,48.84568757,0
+2018,Bastar (ST),INC,Lakheshwar Baghel,74378,Dr. Subhau Kashyap,BJP,40907,33471,76.88,"No,Approx. 28.4",64.51663269,35.48336731,0
+2018,Jagdalpur,INC,Rekhchand Jain,76556,Santosh Bafna,BJP,49116,27440,76.88,"Yes,Approx. 18.2",60.91730855,39.08269145,0
+2018,Chitrakot (ST),INC,Deepak Baij,62616,Lachhuram Kashyap,BJP,44846,17770,76.88,"No,Approx. 24.5",58.26803893,41.73196107,0
+2018,Dantewada (ST),BJP,Bhima Mandavi,37990,Devati Karma,INC,35818,2172,76.88,"Yes,Approx. -8.3",51.47138522,48.52861478,0
+2018,Bijapur (ST),INC,Vikram Mandavi,44011,Mahesh Gagda,BJP,22427,21584,76.88,"Yes,Approx. 48.9",66.24371595,33.75628405,0
+2018,Konta (ST),INC,Kawasi Lakhma,31933,Dhaniram Barse,BJP,25224,6709,76.88,"No,Approx. 15.7",55.86892244,44.13107756,0
+2023,Bharatpur-Sonhat (ST),BJP,Renuka Singh,55809,INC,Gulab Kamro,50890,4919,76.75,"No,Approx. 10.5",52.30508252,47.69491748,0
+2023,Manendragarh,BJP,Shyam Bihari Jaiswal,48503,INC,Ramesh Singh Vakil,36623,11880,76.75,"No,Approx. 11.8",56.9778916,43.0221084,0
+2023,Baikunthpur,BJP,Bhaiyalal Rajwade,66866,INC,Ambika Singh Deo,41453,25413,76.75,"No,Approx. 18.3",61.73062898,38.26937102,0
+2023,Premnagar,BJP,Bhulan Singh Marabi,99957,INC,Khelsai Singh,66667,33290,76.75,"No,Approx. 17.3",59.98955733,40.01044267,0
+2023,Bhatgaon,BJP,Laxmi Rajwade,105162,INC,Paras Nath Rajwade,61200,43962,76.75,"No,Approx. 22.6",63.21275291,36.78724709,0
+2023,Pratappur (ST),BJP,Shakuntala Singh Portey,83796,INC,Rajkumari Shivbhajan Marabi,72088,11708,76.75,"No,Approx. 6.1",53.75535655,46.24464345,0
+2023,Ramanujganj (ST),BJP,Ramvichar Netam,99574,INC,Ajay Kumar Tirkey,69911,29663,76.75,"No,Approx. 16.3",58.75092191,41.24907809,0
+2023,Samri (ST),BJP,Uddheshwari Paikra,83483,INC,Vijay Paikra,69540,13943,76.75,"No,Approx. 7.6",54.55585108,45.44414892,0
+2023,Lundra (ST),BJP,Prabodh Minz,87463,INC,Pritam Ram,63335,24128,76.75,"No,Approx. 14.6",58.0001061,41.9998939,0
+2023,Ambikapur,BJP,Rajesh Agrawal,90780,INC,T. S. Singh Deo,90686,94,76.75,"No,Approx. 0.0",50.02590017,49.97409983,0
+2023,Sitapur (ST),BJP,Ramkumar Toppo,83088,INC,Amarjeet Bhagat,65928,17160,76.75,"No,Approx. 10.4",55.75777098,44.24222902,0
+2023,Jashpur (ST),BJP,Raymuni Bhagat,89103,INC,Vinay Bhagat,71458,17645,76.75,"No,Approx. 9.7",55.49479637,44.50520363,0
+2023,Kunkuri (ST),BJP,Vishnu Deo Sai,87607,INC,U. D. Minj,62063,25544,76.75,"No,Approx. 15.9",58.53344024,41.46655976,0
+2023,Pathalgaon (ST),BJP,Gomati Sai,82320,INC,Rampukar Singh Thakur,82065,255,76.75,"No,Approx. 0.1",50.07756182,49.92243818,0
+2023,Lailunga (ST),INC,Vidyawati Sidar,84666,BJP,Suniti Satyanand Rathiya,80490,4176,76.75,"No,Approx. -2.4",51.26425925,48.73574075,0
+2023,Raigarh,BJP,O. P. Choudhary,129134,INC,Prakash Shakrajeet Naik,64691,64443,76.75,"No,Approx. 31.6",66.62401651,33.37598349,0
+2023,Sarangarh (SC),INC,Uttari Ganpat Jangde,109484,BJP,Shivkumari Saradhan Chouhan,79789,29695,76.75,"No,Approx. 14.5",57.84448918,42.15551082,0
+2023,Kharsia,INC,Umesh Patel,100988,BJP,Mahesh Sahu,79332,21656,76.75,"No,Approx. 11.6",56.00488021,43.99511979,0
+2023,Dharamjaigarh (ST),INC,Laljeet Singh Rathia,90493,BJP,Harishchandra Rathia,80856,9637,76.75,"No,Approx. 6.4",52.81209695,47.18790305,0
+2023,Rampur (ST),INC,Phool Singh Rathiya,93647,BJP,Nanki Ram Kanwar,70788,22859,76.75,"No,Approx. 13.3",56.95077082,43.04922918,0
+2023,Korba,BJP,Lakhan Lal Dewangan,92029,INC,Jai Singh Agrawal,66400,25629,76.75,"No,Approx. 14.9",58.08848128,41.91151872,0
+2023,Katghora,BJP,Premchand Patel,73680,INC,Purushottam Kanwar,56780,16900,76.75,"No,Approx. 10.4",56.4770811,43.5229189,0
+2023,Pali-Tanakhar (ST),GGP,Tuleshwar Markam,60862,INC,Duleshwari Sidar,60148,714,76.75,"No,Approx. 0.4",50.29501694,49.70498306,0
+2023,Marwahi (ST),BJP,Pranav Kumar Marpachi,51960,JCC,Gulab Raj,39882,12078,76.75,"No,Approx. -7.6",56.57542301,43.42457699,0
+2023,Kota,INC,Atal Shrivastava,73479,BJP,Prabal Pratap Singh Judev,65522,7957,76.75,"No,Approx. 4.9",52.86220962,47.13779038,0
+2023,Lormi,BJP,Arun Sao,75070,INC,Thaneshwar Sahu,29179,45891,76.75,"No,Approx. 29.2",72.01028307,27.98971693,0
+2023,Mungeli (SC),BJP,Punnulal Mohle,85429,INC,Sanjit Banerjee,73648,11781,76.75,"No,Approx. 6.9",53.70292374,46.29707626,0
+2023,Takhatpur,BJP,Dharmjeet Singh Thakur,90978,INC,Dr. Rashmi Ashish Singh,76086,14892,76.75,"No,Approx. 8.4",54.45697457,45.54302543,0
+2023,Bilha,BJP,Dharamlal Kaushik,100346,INC,Siyaram Kaushik,91389,8957,76.75,"No,Approx. 4.0",52.33577594,47.66422406,0
+2023,Bilaspur,BJP,Amar Agrawal,83022,INC,Shailesh Pandey,54063,28959,76.75,"No,Approx. 20.2",60.56242477,39.43757523,0
+2023,Beltara,BJP,Sushant Shukla,79528,INC,Vijay Kesarwani,62565,16963,76.75,"No,Approx. 10.3",55.96897806,44.03102194,0
+2023,Masturi (SC),INC,Dilip Lahariya,95497,BJP,Dr. Krishnamurti Bandi,75356,20141,76.75,"No,Approx. 9.9",55.89424827,44.10575173,0
+2023,Akaltara,INC,Raghavendra Kumar Singh,80043,BJP,Saurabh Singh,57285,22758,76.75,"No,Approx. 13.4",58.2860014,41.7139986,0
+2023,Janjgir-Champa,INC,Vyas Kashyap,72900,BJP,Narayan Chandel,65929,6971,76.75,"No,Approx. 4.4",52.51064259,47.48935741,0
+2023,Sakti,INC,Charan Das Mahant,81519,BJP,Dr. Khilawan Sahu,69124,12395,76.75,"No,Approx. 7.7",54.11403119,45.88596881,0
+2023,Chandrapur,INC,Ram Kumar Yadav,85525,BJP,Bahurani Judev,69549,15976,76.75,"No,Approx. 9.1",55.15108916,44.84891084,0
+2023,Jaijaipur,INC,Baleshwar Sahu,76747,BJP,Krishna Kant Chandra,50825,25922,76.75,"No,Approx. 15.5",60.15975292,39.84024708,0
+2023,Pamgarh (SC),INC,Sheshraj Harvansh,63963,BJP,Santosh Lahre,47789,16174,76.75,"No,Approx. 10.8",57.23655952,42.76344048,0
+2023,Saraipali (SC),INC,Chaturi Nand,100503,BJP,Sarla Kosariya,58615,41888,76.75,"No,Approx. 15.9",63.1625586,36.8374414,0
+2023,Basna,BJP,Sampat Agrawal,108871,INC,Devender Bahadur Singh,72078,36793,76.75,"No,Approx. 19.5",60.1666768,39.8333232,0
+2023,Khallari,INC,Dwarikadhish Yadav,104052,BJP,Alka Chandrakar,66933,37119,76.75,"No,Approx. 20.5",60.85446092,39.14553908,0
+2023,Mahasamund,BJP,Yogeshwar Raju Sinha,84594,INC,Dr. Rashmi Chandrakar,68442,16152,76.75,"No,Approx. 9.8",55.27718968,44.72281032,0
+2023,Bilaigarh (SC),INC,Kavita Pran Lahrey,81647,BJP,Dr. Dineshlal Jagade,63708,17939,76.75,"No,Approx. 8.3",56.17075436,43.82924564,0
+2023,Kasdol,INC,Sandeep Sahu,136362,BJP,Dhaniram Dhivar,102597,33765,76.75,"No,Approx. 13.0",57.06501952,42.93498048,0
+2023,Baloda Bazar,BJP,Tank Ram Verma,108381,INC,Shailesh Trivedi,93635,14746,76.75,"No,Approx. 7.1",53.64971091,46.35028909,0
+2023,Bhatapara,INC,Inder Kumar Sao,94066,BJP,Shivratan Sharma,82750,11316,76.75,"No,Approx. 6.0",53.19993666,46.80006334,0
+2023,Dharsiwa,BJP,Anuj Sharma,107283,INC,Chhaya Verma,62940,44343,76.75,"No,Approx. 24.2",63.02497312,36.97502688,0
+2023,Raipur City Gramin,BJP,Motilal Sahu,113032,INC,Pankaj Sharma,77282,35750,76.75,"No,Approx. 17.4",59.39237261,40.60762739,0
+2023,Raipur City West,BJP,Rajesh Munat,98938,INC,Vikas Upadhyay,57709,41229,76.75,"No,Approx. 25.2",63.15984347,36.84015653,0
+2023,Raipur City North,BJP,Purandar Mishra,54279,INC,Kuldeep Singh Juneja,31225,23054,76.75,"No,Approx. 20.5",63.48124064,36.51875936,0
+2023,Raipur City South,BJP,Brijmohan Agrawal,109263,INC,Mahant Ramsundar Das,41544,67719,76.75,"No,Approx. 43.1",72.45220713,27.54779287,0
+2023,Arang (SC),BJP,Guru Khushwant Saheb,94039,INC,Dr. Shivkumar Dahariya,77501,16538,76.75,"No,Approx. 9.3",54.82045004,45.17954996,0
+2023,Abhanpur,BJP,Indra Kumar Sahu,93295,INC,Dhanendra Sahu,77742,15553,76.75,"No,Approx. 9.0",54.54667703,45.45332297,0
+2023,Rajim,BJP,Rohit Sahu,96423,INC,Amitesh Shukla,84512,11911,76.75,"No,Approx. 7.0",53.29151353,46.70848647,0
+2023,Bindrawagarh (ST),INC,Janak Dhruw,92639,BJP,Gowardhan Singh Manjhi,91823,816,76.75,"No,Approx. 0.4",50.22118377,49.77881623,0
+2023,Sihawa (ST),INC,Ambika Markam,84891,BJP,Shrawan Markam,71725,13166,76.75,"No,Approx. 7.7",54.20327425,45.79672575,0
+2023,Kurud,BJP,Ajay Chandrakar,94712,INC,Tarni Neelam Chandrakar,86622,8090,76.75,"No,Approx. 4.3",52.23069033,47.76930967,0
+2023,Dhamtari,INC,Onkar Sahu,88544,BJP,Rajana Dipendra Sahu,85938,2606,76.75,"No,Approx. 1.4",50.7467819,49.2532181,0
+2023,Sanjari-Balod,INC,Sangeeta Sinha,84649,BJP,Rakesh Kumar Yadav,67603,17046,76.75,"No,Approx. 9.3",55.59795602,44.40204398,0
+2023,Dondi Lohara (ST),INC,Anila Bhendiya,102762,BJP,Devlal Thakur,67183,35579,76.75,"No,Approx. 19.5",60.46779841,39.53220159,0
+2023,Gunderdehi,INC,Kunwer Singh Nishad,103191,BJP,Virendra Sahu,88328,14863,76.75,"No,Approx. 7.2",53.88029386,46.11970614,0
+2023,Patan,INC,Bhupesh Baghel,95438,BJP,Vijay Baghel,75715,19723,76.75,"No,Approx. 10.4",55.76180377,44.23819623,0
+2023,Durg Gramin,BJP,Lalit Chandrakar,87175,INC,Tamradhwaj Sahu,70533,16642,76.75,"No,Approx. 10.0",55.27620666,44.72379334,0
+2023,Durg City,BJP,Gajendra Yadav,97906,INC,Arun Vora,49209,48697,76.75,"No,Approx. 31.8",66.55065765,33.44934235,0
+2023,Bhilai Nagar,INC,Devendra Yadav,54405,BJP,Prem Prakash Pandey,53141,1264,76.75,"No,Approx. 1.1",50.58765551,49.41234449,0
+2023,Vaishali Nagar,BJP,Rikesh Sen,98272,INC,Mukesh Chandrakar,58198,40074,76.75,"No,Approx. 24.2",62.80564965,37.19435035,0
+2023,Ahiwara (SC),BJP,Domanlal Korsewada,96717,INC,Nirmal Korse,71454,25263,76.75,"No,Approx. 14.3",57.51110477,42.48889523,0
+2023,Saja,BJP,Ishwar Sahu,101789,INC,Ravindra Choubey,96593,5196,76.75,"No,Approx. 2.5",51.30959462,48.69040538,0
+2023,Bemetara,BJP,Dipesh Sahu,97731,INC,Ashish Chhabda,88597,9134,76.75,"No,Approx. 4.6",52.45105406,47.54894594,0
+2023,Navagarh (SC),BJP,Dayaldas Baghel,101631,INC,Guru Rudra Kumar,86454,15177,76.75,"No,Approx. 7.5",54.03461201,45.96538799,0
+2023,Pandariya,BJP,Bhawna Bohra,120847,INC,Neelu Chandravanshi,94449,26398,76.75,"No,Approx. 11.1",56.13062946,43.86937054,0
+2023,Kawardha,BJP,Vijay Sharma,144257,INC,Mohammad Akbar,104665,39592,76.75,"No,Approx. 15.4",57.95269201,42.04730799,0
+2023,Khairagarh,INC,Yashoda Verma,89704,BJP,Vikrant Singh,84070,5634,76.75,"No,Approx. 3.0",51.62107105,48.37892895,0
+2023,Dongargarh (SC),INC,Harshita Swami Baghel,89145,BJP,Vinod Khandekar,74778,14367,76.75,"No,Approx. 8.2",54.38224044,45.61775956,0
+2023,Rajnandgaon,BJP,Raman Singh,102499,INC,Girish Dewangan,57415,45084,76.75,"No,Approx. 27.0",64.09632678,35.90367322,0
+2023,Dongargaon,INC,Daleshwar Sahu,81479,BJP,Bharatlal Verma,78690,2789,76.75,"No,Approx. 1.6",50.87064288,49.12935712,0
+2023,Khujji,INC,Bholaram Sahu,80465,BJP,Geeta Ghasi Sahu,54521,25944,76.75,"No,Approx. 16.3",59.60988547,40.39011453,0
+2023,Mohla-Manpur,INC,Indrashah Mandavi,77454,BJP,Sanjeev Shah,45713,31741,76.75,"No,Approx. 23.7",62.88535078,37.11464922,0
+2023,Antagarh (ST),BJP,Vikram Usendi,59547,INC,Roop Singh Potai,35837,23710,76.75,"No,Approx. 17.0",62.42870922,37.57129078,0
+2023,Bhanupratappur (ST),INC,Savitri Manoj Mandavi,83931,BJP,Gautam Uikey,52999,30932,76.75,"No,Approx. 18.7",61.29482217,38.70517783,0
+2023,Kanker (ST),BJP,Asharam Netam,67980,INC,Shankar Dhruv,67964,16,76.75,"No,Approx. 0.0",50.00588478,49.99411522,0
+2023,Keshkal (ST),BJP,Neelkanth Tekam,77438,INC,Sant Ram Netam,71878,5560,76.75,"No,Approx. 3.3",51.86182325,48.13817675,0
+2023,Kondagaon (ST),BJP,Lata Usendi,80465,INC,Mohan Lal Markam,61893,18572,76.75,"No,Approx. 11.9",56.52299133,43.47700867,0
+2023,Narayanpur (ST),BJP,Kedar Nath Kashyap,69110,INC,Chandan Kashyap,49580,19188,76.75,"No,Approx. 13.5",58.22731485,41.77268515,0
+2023,Bastar (ST),INC,Lakheshwar Baghel,68401,BJP,Maniram Kashyap,61967,6434,76.75,"No,Approx. 4.4",52.46763009,47.53236991,0
+2023,Jagdalpur,BJP,Kiran Singh Deo,90336,INC,Jitin Jaiswal,60502,29834,76.75,"No,Approx. 18.4",59.88941779,40.11058221,0
+2023,Chitrakot (ST),BJP,Vinayak Goyal,63954,INC,Deepak Bajj,55584,8370,76.75,"No,Approx. 5.7",53.50097877,46.49902123,0
+2023,Dantewada (ST),BJP,Chaitram Atami,57739,INC,K. Chavindra Mahendra Karma,40936,16803,76.75,"No,Approx. 12.5",58.51431467,41.48568533,0
+2023,Bijapur (ST),INC,Vikram Mandavi,35739,BJP,Mahesh Gagda,33033,2706,76.75,"No,Approx. 3.3",51.96737044,48.03262956,0
+2023,Konta (ST),INC,Kawasi Lakhma,32776,BJP,Soyam Muka,30795,1981,76.75,"No,Approx. 2.0",51.55810039,48.44189961,0
